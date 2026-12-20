@@ -92,31 +92,41 @@ docker compose up -d
 
 Displays the environment selector with Development Environment and Production Environment buttons.
 
-![Multi-Environment Landing Page](image_bsn3n4.png)
+<img width="1912" height="622" alt="main app" src="https://github.com/user-attachments/assets/3bd19e91-7d23-4bd1-b9ab-71766700f26a" />
+
+
 
 #### 3.2 Development Tickets UI (`http://localhost:8080/dev`)
 
 Displays the DEV Tickets view with Completed Tickets and Pending Tickets sections.
 
-![DEV Tickets Page](image_1l4T-a.png)
+<img width="1916" height="497" alt="devtickets" src="https://github.com/user-attachments/assets/24e25caa-7933-4fa3-b2cc-b08bb80bdf2d" />
+
 
 #### 3.3 Production Tickets UI (`http://localhost:8080/prod`)
 
 Displays the PROD Tickets view with Completed Tickets and Pending Tickets sections.
 
-![PROD Tickets Page](image_Kd8xlP.png)
+<img width="1882" height="425" alt="prod tickets" src="https://github.com/user-attachments/assets/0d69fbfd-b2a5-4320-90bc-2c1a88f60d7f" />
+
 
 #### 3.4 Development Backend API (`http://localhost:3001/api/tickets`)
 
 Returns the JSON response for the Development environment.
 
-![DEV Backend API Response](image_y7qabz.png)
+<img width="1919" height="487" alt="apiendpoint2" src="https://github.com/user-attachments/assets/3165b3e3-3a93-40d4-b433-9147daaf04b3" />
+
 
 #### 3.5 Production Backend API (`http://localhost:3002/api/tickets`)
 
 Returns the JSON response for the Production environment.
 
-![PROD Backend API Response](image_3hTyTT.png)
+<img width="1913" height="740" alt="api tickets" src="https://github.com/user-attachments/assets/bd55bd74-e4e2-4116-b6b4-a701e4c1e019" />
+
+### containers running 
+<img width="1639" height="382" alt="containers running" src="https://github.com/user-attachments/assets/cc5f2806-99b5-4e3d-bef3-e46e987c5877" />
+
+
 
 ## 6. Stop Services
 
