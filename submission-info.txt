@@ -1,0 +1,9 @@
+Student Name: Vivek Kumar Dubey
+Project name- skill Test 1: Cloud and Containers- Multienvapp
+Repository URL: https://github.com/vivek-dubey22/MultienvApp
+Deployment Status: Working
+Access URLs:
+- Development: http://localhost:3001/dev
+- Production: http://localhost:3002/prod
+- Frontend: http://localhost:8080
+Date of Submission: 24-12-2026
